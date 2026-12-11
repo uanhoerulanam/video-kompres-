@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Video Compressor - Kompres Video Jadi Kecil</title>
+<style>
+:root{--bg:#f6f7f9;--card:#fff;--text:#1d2129;--muted:#5d6572;--accent:#1f7ae0;--line:#e5e8ec;--ok:#1f9d55;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);color-scheme:light}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#14161a;--card:#1e2126;--text:#eceff3;--muted:#a3abb7;--line:#2e333b;--ok:#4cc27f;--accent:#5aa2ff;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#14161a;--card:#1e2126;--text:#eceff3;--muted:#a3abb7;--line:#2e333b;--ok:#4cc27f;--accent:#5aa2ff;color-scheme:dark}
+*{box-sizing:border-box}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+body{margin:0;background:var(--bg);color:var(--text);font:16px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+.wrap{max-width:680px;margin:0 auto;padding:24px 16px 48px}
+header{text-align:center;padding:16px 0 8px}
+.logo img{width:100%;height:100%;object-fit:cover;border-radius:20px;display:block}
+.logo{overflow:hidden;width:72px;height:72px;border-radius:20px;background:var(--accent);color:#fff;font-size:36px;display:flex;align-items:center;justify-content:center;margin:0 auto 12px}
+h1{font-size:28px;line-height:1.25;margin:0 0 8px}
+header p{color:var(--muted);margin:0}
+.hero{margin-top:18px;background:var(--card);border:1px solid var(--line);border-left:4px solid var(--ok);border-radius:14px;padding:14px 16px;font-size:17px;font-weight:700;text-align:center}
+.stats{display:flex;gap:8px;margin:20px 0}
+.stats div{flex:1;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:10px 4px;text-align:center}
+.stats b{display:block;font-size:18px}
+.stats span{font-size:12px;color:var(--muted)}
+.btn{display:block;text-align:center;background:var(--accent);color:#fff;font-weight:700;text-decoration:none;padding:14px;border-radius:12px}
+section{margin-top:28px}
+h2{font-size:20px;margin:0 0 12px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 16px;margin-bottom:12px}
+.card h3{font-size:16px;margin:0 0 6px;color:var(--accent)}
+ul{margin:0;padding-left:20px;color:var(--muted);font-size:15px}
+li{margin-bottom:2px}
+.pros{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.pros div{background:var(--card);border:1px solid var(--ok);border-radius:12px;padding:10px 12px;font-size:15px}
+.shot{text-align:center}
+.shot img{display:block;width:100%;max-width:260px;margin:0 auto 10px;border-radius:12px;border:1px solid var(--line)}
+.shot p{margin:0;color:var(--muted);font-size:14px}
+.big{font-size:26px;font-weight:800;color:var(--ok);margin:0 0 4px}
+.note{border-left:4px solid var(--accent)}
+.credit{text-align:center;margin-top:32px;padding:14px;background:var(--card);border:1px solid var(--line);border-radius:12px}
+.credit p{margin:0 0 4px}
+.credit a{color:var(--accent);font-weight:700;text-decoration:none;word-break:break-all}
+footer{text-align:center;color:var(--muted);font-size:13px;margin-top:16px}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+<div class="logo"><img src="vmlogo.jpg" alt="Video Compressor" onerror="this.replaceWith('🗜️')"></div>
+<h1>Video Compressor</h1>
+<p>Perkecil ukuran video, tetap tajam dan suara tetap jernih.</p>
+</header>
+
+<div class="hero">Kompres file jadi kecil tanpa menurunkan kualitas audio dan ketajaman.</div>
+
+<div class="stats">
+<div><b>4,8 ★</b><span>Rating</span></div>
+<div><b>5 jt+</b><span>Download</span></div>
+<div><b>No</b><span>Iklan</span></div>
+</div>
+<a class="btn" href="https://ankraixmotionlink.vercel.app" target="_blank" rel="noopener">Download di Saluran</a>
+
+<section>
+<h2>Hasil Nyata</h2>
+<div class="card shot">
+<img src="vm.jpg" alt="Hasil kompres: dari 112.89 MB jadi 8.99 MB, hemat 93 persen" loading="lazy" onerror="this.style.display='none'">
+<p class="big">Hemat 103,90 MB (93%)</p>
+<p>Dari 112,89 MB jadi 8,99 MB saja.</p>
+</div>
+</section>
+
+<section>
+<h2>Kelebihan</h2>
+<div class="pros">
+<div>✅ Ukuran jadi jauh lebih kecil</div>
+<div>✅ Tetap tajam</div>
+<div>✅ Audio tetap jernih</div>
+<div>✅ Banyak format video</div>
+</div>
+</section>
+
+<section>
+<h2>Fitur Lengkap</h2>
+<div class="card"><h3>🎬 Kompres Video</h3><ul>
+<li>Kompres dengan mempertahankan kualitas asli</li>
+<li>Pilih profil kompres siap pakai (kualitas dan ukuran berbeda)</li>
+<li>Tentukan ukuran akhir sendiri secara manual</li>
+<li>Pratinjau singkat hasil kompres sebelum proses dimulai</li>
+<li>Antrean beberapa video sekaligus (mode batch)</li>
+<li>Pilih codec X264 (lebih cepat) atau X265/HEVC (lebih kecil)</li>
+<li>Atur kecepatan proses (makin cepat, ukuran makin besar)</li>
+<li>Atur resolusi sendiri, misalnya 1080p, 720p, 480p, atau angka bebas</li>
+<li>Atur resolusi dan bitrate dengan perkiraan ukuran sebelum mulai</li>
+</ul></div>
+<div class="card"><h3>🔄 Konversi Video</h3><ul>
+<li>Buka format MP4, MKV, AVI, 3GP, FLV, MTS, MPEG, MPG, WMV, M4V, MOV, VOB</li>
+<li>Ubah ke MP4, MKV, AVI, 3GP, FLV, MTS, M4V, MOV (fitur Pro)</li>
+</ul></div>
+<div class="card"><h3>🛠️ Fitur Lainnya</h3><ul>
+<li>Bandingkan video asli dan hasil kompres dalam satu layar</li>
+<li>Hapus file asli atau file hasil langsung dari aplikasi</li>
+<li>Putar dan bagikan video hasil kompres</li>
+<li>Hemat dan bersihkan ruang penyimpanan HP</li>
+</ul></div>
+</section>
+
+<section>
+<h2>Tips Supaya Tetap Tajam</h2>
+<div class="card"><ul>
+<li>Pilih codec X265 (HEVC) untuk ukuran paling kecil dengan kualitas bagus.</li>
+<li>Pakai profil yang mempertahankan kualitas asli, jangan turunkan resolusi.</li>
+<li>Lihat pratinjau dulu sebelum mulai kompres.</li>
+<li>Bandingkan hasil dengan video asli sebelum menghapus file aslinya.</li>
+</ul></div>
+</section>
+
+<section>
+<h2>Kegunaan</h2>
+<div class="card"><ul>
+<li>Kirim video lewat WhatsApp atau Telegram dengan ukuran kecil</li>
+<li>Upload video ke media sosial lebih cepat</li>
+<li>Kosongkan memori HP yang penuh</li>
+<li>Kecilkan video gameplay atau hasil rekam layar</li>
+</ul></div>
+</section>
+
+<section>
+<h2>Catatan</h2>
+<div class="card note"><ul>
+<li>Pada beberapa video, hasil kompres bisa jadi lebih besar dari aslinya. Coba profil atau codec lain.</li>
+<li>Di versi resmi ada iklan, dan beberapa pengguna melaporkan aplikasi perlu internet.</li>
+</ul></div>
+</section>
+
+<div class="credit">
+<p>Dibuat oleh <b>TT: ANKRAIXMOTION</b></p>
+<a href="https://ankraixmotionlink.vercel.app" target="_blank" rel="noopener">ankraixmotionlink.vercel.app</a>
+</div>
+<footer>Informasi fitur berdasarkan halaman Google Play Compress Video Size Compressor.</footer>
+</div>
+</body>
+</html>
